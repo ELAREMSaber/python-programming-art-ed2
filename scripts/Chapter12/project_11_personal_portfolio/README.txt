@@ -1,0 +1,1 @@
+Project 11 contains the Flask script, HTML templates, and CSS stylesheet. The chapter also suggests an optional image file static/images/profile.jpg, but no actual image file is provided in the book.

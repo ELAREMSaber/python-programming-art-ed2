@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="new-post">
+    <h2>Create a New Post</h2>
+    <form method="post">
+        <label for="title">Title</label>
+        <input type="text" id="title" name="title" required>
+
+        <label for="content">Message</label>
+        <textarea id="content" name="content" rows="5" required></textarea>
+
+        <button type="submit">Publish</button>
+    </form>
+</section>
+
+<section class="posts">
+    <h2>Forum Posts</h2>
+    {% if posts %}
+        {% for post in posts %}
+            <article class="post">
+                <h3>{{ post["title"] }}</h3>
+                <p>{{ post["content"] }}</p>
+            </article>
+        {% endfor %}
+    {% else %}
+        <p>No posts have been published yet.</p>
+    {% endif %}
+</section>
+{% endblock %}

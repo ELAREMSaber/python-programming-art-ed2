@@ -1,0 +1,1 @@
+Project 10 contains the Flask script and its HTML templates. The chapter's final version does not include a CSS file for this project; CSS is suggested only as a possible extension.

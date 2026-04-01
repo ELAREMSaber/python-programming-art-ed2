@@ -1,0 +1,1 @@
+Project 12 contains the Flask script, HTML templates, and CSS stylesheet. The SQLite database file forum.db will be created automatically when app.py is run for the first time.

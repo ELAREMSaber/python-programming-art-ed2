@@ -1,0 +1,13 @@
+This chapter brings together the main concepts
+developed throughout the book and applies them
+to complete projects. Its purpose is to help
+the reader move from isolated programming techniques
+to the construction of coherent and useful applications.
+The projects have been selected to consolidate essential
+skills, strengthen good programming habits, and develop
+greater independence in problem solving. The first projects
+remain fully accessible to beginners, while the later ones
+open the way to broader domains such as web development,
+game development, and data analysis. By the end of this chapter,
+the reader should be able to design, structure, test,
+and improve Python programs with greater confidence, rigor, and autonomy.
